@@ -13,7 +13,7 @@ jobs:
         with:
           gradle-version: '8.8'
       - name: Extrair projeto
-        run: unzip -q -o ben10mega-projeto.zip
+        run: unzip -q -o ben10mega-projeto
       - name: Compilar
         run: |
           set -o pipefail
